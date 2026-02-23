@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #0f3d22;
+  background-image: radial-gradient(ellipse 80% 60% at 50% 0%, #2a7a4a, #0a2a17);
+  font-family: 'DM Sans', sans-serif;
+  padding: 32px 24px;
+}
+
+/* ── Botón Agregar ── */
+.container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+button.btn-outline-primary {
+  background: linear-gradient(135deg, #e02222 0%, #aa1616 100%) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s !important;
+  box-shadow: 0 6px 18px rgba(180, 20, 20, 0.4) !important;
+  margin-bottom: 8px !important;
+}
+
+button.btn-outline-primary:hover {
+  opacity: 0.9 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 10px 24px rgba(180, 20, 20, 0.55) !important;
+}
+
+/* ── Título ── */
+h3 {
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0 0 16px 8px;
+  border-left: 3px solid #cc1f1f;
+  padding-left: 12px;
+  display: inline-block;
+}
+
+/* ── Tabla ── */
+.table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: separate !important;
+  border-spacing: 0 6px !important;
+  font-family: 'DM Sans', sans-serif !important;
+}
+
+.table-dark {
+  --bs-table-bg: transparent !important;
+  --bs-table-striped-bg: transparent !important;
+  --bs-table-hover-bg: transparent !important;
+  background-color: transparent !important;
+  color: #f0f0f0 !important;
+}
+
+.table-striped-columns > :not(caption) > * > * {
+  background-color: transparent !important;
+}
+
+thead tr {
+  background: rgba(0, 0, 0, 0.35) !important;
+}
+
+thead th {
+  background: rgba(0, 0, 0, 0.3) !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+  font-size: 0.68rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  padding: 12px 10px !important;
+  border: none !important;
+  white-space: nowrap;
+}
+
+thead th:first-child { border-radius: 10px 0 0 10px !important; }
+thead th:last-child  { border-radius: 0 10px 10px 0 !important; }
+
+tbody tr {
+  background: rgba(255, 255, 255, 0.06) !important;
+  transition: background 0.2s, transform 0.2s !important;
+}
+
+tbody tr:hover {
+  background: rgba(255, 255, 255, 0.11) !important;
+  transform: translateY(-1px);
+}
+
+tbody td {
+  background: transparent !important;
+  color: #f0f0f0 !important;
+  font-size: 0.82rem !important;
+  padding: 11px 10px !important;
+  border: none !important;
+  vertical-align: middle !important;
+  white-space: nowrap;
+}
+
+tbody td:first-child { border-radius: 10px 0 0 10px !important; }
+tbody td:last-child  { border-radius: 0 10px 10px 0 !important; }
+
+/* ── Botones de acción ── */
+button.btn-outline-warning {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 0.72rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  transition: background 0.2s, border-color 0.2s !important;
+  white-space: nowrap;
+}
+
+button.btn-outline-warning:hover {
+  background: rgba(255, 255, 255, 0.18) !important;
+  border-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+button.btn-outline-danger {
+  background: linear-gradient(135deg, #e02222 0%, #aa1616 100%) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s !important;
+  margin-left: 6px !important;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(180, 20, 20, 0.45) !important;
+}
+
+button.btn-outline-danger:hover {
+  opacity: 0.9 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 8px 18px rgba(180, 20, 20, 0.65) !important;
+}

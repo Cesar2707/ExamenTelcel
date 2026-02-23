@@ -1,0 +1,46 @@
+<div class="contrainer">
+    <div class="card-shadow">
+        <div class="card-header bg-primary text-white">
+            <h3>FORMULARIO AGREGAR CLIENTE</h3>
+        </div>
+        <div class="card-body">
+            <form (ngSubmit)="guardar()">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">NOMBRE</label>
+                    <input type="text" id="nombre" name="nombre" class="form-control"[(ngModel)]="client.nombre" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="ap_paterno" class="form-label">APELLIDO PATERNO</label>
+                    <input type="text" id="ap_paterno" name="ap_paterno" class="form-control"[(ngModel)]="client.ap_paterno" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="ap_materno" class="form-label">APELLIDO MATERNO</label>
+                    <input type="text" id="ap_materno" name="ap_materno" class="form-control"[(ngModel)]="client.ap_materno" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="fecha_nacimiento" class="form-label">FECHA DE NACIMIENTO</label>
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" class="form-control"[(ngModel)]="client.fecha_nacimiento" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="celular" class="form-label">CELULAR</label>
+                    <input type="text" id="celular" name="celular" class="form-control"[(ngModel)]="client.celular" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="correo" class="form-label">CORREO</label>
+                    <input type="text" id="correo" name="correo" class="form-control"[(ngModel)]="client.correo" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="nss" class="form-label">NSS</label>
+                    <input type="text" id="nss" name="nss" class="form-control"[(ngModel)]="client.nss" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="curp" class="form-label">CURP</label>
+                    <input type="text" id="curp" name="curp" class="form-control"[(ngModel)]="client.curp" required/>
+                </div>
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-outline-success">GUARDAR DATOS</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

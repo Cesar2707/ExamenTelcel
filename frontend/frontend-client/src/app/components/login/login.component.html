@@ -1,0 +1,30 @@
+<div>
+  <!-- LOGO -->
+  <div class="logo-wrapper">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+      <rect x="88" y="28" width="13" height="84" fill="#ffffff" rx="1"/>
+      <rect x="88" y="28" width="48" height="13" fill="#ffffff" rx="1"/>
+      <rect x="123" y="28" width="13" height="42" fill="#ffffff" rx="1"/>
+      <rect x="113" y="55" width="13" height="13" fill="#ffffff" rx="1"/>
+      <rect x="88" y="63" width="44" height="11" fill="#ffffff" rx="1"/>
+      <rect x="123" y="63" width="15" height="49" fill="#ffffff" rx="1"/>
+      <rect x="113" y="98" width="13" height="14" fill="#ffffff" rx="1"/>
+      <rect x="88" y="99" width="50" height="13" fill="#ffffff" rx="1"/>
+      <circle cx="163" cy="76" r="7" fill="#cc1f1f"/>
+      <rect x="88" y="122" width="50" height="3" fill="#cc1f1f" rx="1"/>
+      <line x1="178" y1="35" x2="178" y2="120" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+      <text x="194" y="84" font-family="Georgia, serif" font-size="38"
+            font-weight="bold" fill="#ffffff" letter-spacing="3">BANCO</text>
+      <text x="196" y="106" font-family="Georgia, serif" font-size="10"
+            fill="rgba(255,255,255,0.6)" letter-spacing="6">INSTITUCIONAL</text>
+    </svg>
+  </div>
+  <!-- DIVISOR -->
+ <span class="divider"></span>
+
+    <h2>Inicia Sesion</h2>
+    <input [(ngModel)]="usuario" placeholder="Usuario" /><br>
+    <input [(ngModel)]="password" type="password" placeholder="Password" /><br>
+    <button (click)="login()">ENTRAR</button>
+    <p>{{error}}</p>
+</div>

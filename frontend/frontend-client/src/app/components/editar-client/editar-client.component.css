@@ -1,0 +1,109 @@
+:host {
+  --azteca-verde-oscuro: #005C2E;
+  --azteca-verde-medio: #007A3D;
+  --azteca-blanco: #FFFFFF;
+  --azteca-rojo: #E8392A;
+  --azteca-gris-texto: #333333;
+
+  display: block;
+  min-height: 100vh;
+  background-color: var(--azteca-verde-oscuro);
+}
+
+.contrainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: radial-gradient(ellipse at center, #1a6b3c 0%, #005C2E 60%, #003d1e 100%);
+}
+
+.card-shadow {
+  background-color: var(--azteca-blanco);
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  width: 100%;
+  max-width: 560px;
+}
+
+.card-header {
+  background-color: var(--azteca-blanco) !important;
+  padding: 1.5rem 1.75rem 1rem 1.75rem;
+  border-bottom: 2px solid var(--azteca-rojo);
+}
+
+.card-header h3 {
+  color: var(--azteca-verde-oscuro);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0;
+  padding-left: 0.75rem;
+  border-left: 4px solid var(--azteca-rojo);
+}
+
+.card-body {
+  padding: 1.5rem 1.75rem 2rem 1.75rem;
+  background-color: var(--azteca-blanco);
+}
+
+.form-label {
+  color: var(--azteca-verde-oscuro);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.form-control {
+  border: 1.5px solid #cde4d8;
+  border-radius: 6px;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.95rem;
+  color: var(--azteca-gris-texto);
+  background-color: var(--azteca-blanco);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-control:focus {
+  border-color: var(--azteca-verde-medio);
+  box-shadow: 0 0 0 3px rgba(0, 122, 61, 0.15);
+  outline: none;
+}
+
+.mb-3 {
+  margin-bottom: 1.1rem;
+}
+
+.d-grid {
+  display: grid;
+  margin-top: 0.5rem;
+}
+
+.btn {
+  background-color: var(--azteca-verde-oscuro);
+  color: var(--azteca-blanco);
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  width: 100%;
+}
+
+.btn:hover {
+  background-color: var(--azteca-verde-medio);
+}
+
+.btn:active {
+  background-color: var(--azteca-rojo);
+  transform: scale(0.99);
+}

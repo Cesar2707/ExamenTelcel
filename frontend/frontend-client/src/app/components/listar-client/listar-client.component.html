@@ -1,0 +1,42 @@
+<br>
+<div class="container">
+    <button (click)="agregar()" class="btn btn-outline-primary">Agregar Cliente</button>
+</div>
+<br>
+<h3>Listado De Clientes</h3>
+<div class="container">
+    <table class="table table-dark table-striped-columns">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NOMBRE</th>
+                <th>APELLIDO PATERNO</th>
+                <th>APELLIDO MATERNO</th>
+                <th>EDAD</th>
+                <th>CELULAR</th>
+                <th>CORREO</th>
+                <th>NSS</th>
+                <th>CURP</th>
+                <th>ACCIONES</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let client of client">
+                <td>{{client.id}}</td>
+                <td>{{client.nombre}}</td>
+                <td>{{client.ap_paterno}}</td>
+                <td>{{client.ap_materno}}</td>
+                <td>{{client.edad}}</td>
+                <td>{{client.celular}}</td>
+                <td>{{client.correo}}</td>
+                <td>{{client.nss}}</td>
+                <td>{{client.curp}}</td>
+                <td>
+                    <button (click)="editar(client.id)" class="btn btn-outline-warning">EDITAR CORREO</button>
+
+                    <button (click)="eliminar(client.id)" class="btn btn-outline-danger" style="margin-left:20px;">ELIMINAR</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
